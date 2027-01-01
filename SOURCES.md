@@ -18,3 +18,4 @@ Swapped under the portfolio-wide image audit. Every pick personally verified by 
 - images/photo3.jpg — Pexels (ID in image-replace manifests)
 - images/photo4.jpg — Pexels 28215391, Nic Wood
 - images/photo5.jpg — Pexels (ID in image-replace manifests)
+- photo5.jpg — Pexels photo 29923357 (Pexels License), replaced Jan 1, 2027 quarterly photo audit.
